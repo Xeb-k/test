@@ -1,0 +1,4 @@
+﻿3
+Vadovelio g.; 235; 1; 2
+Knygų g.; 150; 2; 1
+Studentų g.; 200; 2; 0
